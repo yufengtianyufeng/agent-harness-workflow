@@ -1,6 +1,16 @@
 # Agent Harness Workflow
 
-A beginner-friendly workflow template for using coding agents such as Codex and Claude Code in the same repository.
+Install a production-ready `AGENTS.md` / `CLAUDE.md` workflow in one command, with health checks, context routing, and Codex + Claude Code compatibility.
+
+```text
+node path\to\agent-harness-workflow\scripts\install.mjs
+
+[postinstall] PASS harness health - [HARNESS] score: 10/10
+[postinstall] PASS context budget - within limits
+[postinstall] PASS compact sync - JSON files parse
+```
+
+Agent Harness Workflow is a beginner-friendly template for using coding agents such as Codex and Claude Code in the same repository.
 
 You do not need to understand "vibe coding" first. The intended experience is:
 
@@ -16,6 +26,29 @@ The template gives your project:
 - a high-risk mode for schema, security, and cross-module changes
 - shared rules for Codex, Claude Code, and other agents
 - health checks that tell you when the workflow is getting too heavy
+
+## Use Cases
+
+Use this when:
+
+- you use both Codex and Claude Code
+- agents keep forgetting project rules
+- your `CLAUDE.md` or `AGENTS.md` is getting too large
+- reviews accidentally trigger full implementation workflow
+- handoff is scattered across chat history or runtime memory
+- you want a reusable harness across multiple repositories
+- you need lightweight read-only mode plus strict execution gates
+
+## Before / After
+
+| Before | After |
+|---|---|
+| Every agent reads everything | Read-only tasks stay light |
+| Rules live in memory or chat | Rules live in repository files |
+| Review, planning, and implementation use the same heavy flow | Work is routed by task type |
+| Handoff is scattered | Handoff lives in `docs/HANDOFF.md` |
+| There is no signal when the harness bloats | `harness:health` reports the problem |
+| Codex and Claude Code drift apart | Both share `AGENTS.md`, `CLAUDE.md`, and `agent_context.json` |
 
 ## Easiest Install: Ask An Agent
 
@@ -95,6 +128,10 @@ scripts/*.mjs              Health, budget, sync, and gate helpers
 docs/AGENT_HARNESS_INSTALL_REPORT.md  Install result and next-agent prompt
 ```
 
+## Examples
+
+See [examples/README.md](examples/README.md) for minimal install scenarios and expected output.
+
 ## After Install
 
 Open `docs/AGENT_HARNESS_INSTALL_REPORT.md`. If all checks pass, tell your future coding agent:
@@ -112,3 +149,25 @@ Claude Code memory and Codex memory are useful hints, not shared truth. Stable r
 ## GitHub Upload
 
 This folder is ready to become a GitHub repository, but it does not initialize git or upload anything for you.
+
+## Recommended GitHub Topics
+
+```text
+ai-agents
+coding-agent
+codex
+claude-code
+vibe-coding
+agent-workflow
+agent-harness
+developer-tools
+prompt-engineering
+repository-template
+automation
+```
+
+## Recommended Repository Description
+
+```text
+Beginner-friendly agent workflow template for Codex, Claude Code, and multi-agent coding projects.
+```
