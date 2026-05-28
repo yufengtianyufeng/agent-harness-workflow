@@ -1,0 +1,9 @@
+{
+  "name": "minimal-node-harness-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "harness:health": "node scripts/harness-health.mjs",
+    "check:context-budget": "node scripts/check-context-budget.mjs"
+  }
+}

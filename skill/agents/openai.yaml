@@ -1,0 +1,3 @@
+display_name: Agent Harness Workflow
+short_description: Install a reusable Codex/Claude Code workflow harness.
+default_prompt: Add a portable agent harness workflow to this repository and localize it to the project commands.

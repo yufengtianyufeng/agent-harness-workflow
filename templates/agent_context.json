@@ -1,0 +1,20 @@
+{
+  "profiles": {
+    "readonly_question": ["AGENTS.md", "docs/CURRENT.compact.json"],
+    "planning": ["AGENTS.md", "docs/CURRENT.compact.json", "docs/INDEX.md"],
+    "implementation": ["AGENTS.md", "CLAUDE.md", "docs/CURRENT.compact.json", "docs/INDEX.md"],
+    "code_review": ["AGENTS.md", "docs/CURRENT.compact.json", "CODEX.md"],
+    "security_review": ["AGENTS.md", "CLAUDE.md", "CODEX.md", "docs/SECURITY.md"],
+    "gate": ["CLAUDE.md", "docs/TESTING.md", "docs/checklists/gate.md"],
+    "handoff": ["docs/HANDOFF.md"]
+  },
+  "never_default_read": [
+    "node_modules",
+    "dist",
+    "build",
+    "coverage",
+    "docs/archive",
+    "docs/handoffs",
+    "raw-memory"
+  ]
+}

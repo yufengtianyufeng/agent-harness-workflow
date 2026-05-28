@@ -1,0 +1,18 @@
+{
+  "project": "<PROJECT_NAME>",
+  "phase": "<CURRENT_PHASE>",
+  "status": "<CURRENT_STATUS>",
+  "active_items": [],
+  "completed_recent": [],
+  "claims": [],
+  "red_zones": ["<RISK_AREAS>"],
+  "dev_server": "<DEV_SERVER_URL>",
+  "test_profiles": {
+    "quick": "<QUICK_TEST_COMMAND>",
+    "release": "<RELEASE_TEST_COMMAND>"
+  },
+  "gate": {
+    "types": "<TYPECHECK_COMMAND>",
+    "health": "node scripts/harness-health.mjs"
+  }
+}

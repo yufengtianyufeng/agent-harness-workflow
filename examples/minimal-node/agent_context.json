@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "readonly_question": ["AGENTS.md", "docs/CURRENT.compact.json"],
+    "implementation": ["AGENTS.md", "CLAUDE.md", "docs/CURRENT.compact.json"]
+  },
+  "never_default_read": ["node_modules", "dist"]
+}
